@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.uv-cache/
+.mplconfig/
+
+# JPL ephemeris (3.2 GB) — regenerated via make deps
+data/ephem/
+
+# Generated datasets — regenerated via make all
+data/windows.bin
+data/windows_index.json
+data/eclipses.json
+data/catalog_candidates.json
+data/meta.json
+data/index.json
+data/elements_*.bin
+data/test_*.json
+

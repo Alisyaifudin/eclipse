@@ -1,0 +1,8 @@
+#!/bin/bash
+# Convenience wrapper: run python in the project venv with a writable MPLCONFIGDIR
+cd "$(dirname "$0")/.."
+export UV_CACHE_DIR="$PWD/.uv-cache"
+export UV_PYTHON_INSTALL_DIR="$PWD/.uv-pythons"
+export MPLCONFIGDIR="$PWD/.mplconfig"
+mkdir -p "$MPLCONFIGDIR"
+exec .venv/bin/python "$@"

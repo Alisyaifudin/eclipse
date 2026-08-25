@@ -1,0 +1,9 @@
+feat: solar eclipse dataset pipeline (v1) + info.md docs
+
+- tools/: build_catalog, build_windows, build_elements, build_index,
+  verify, final_report (pure JPL DE441 ephemeris, no N-body sim)
+- data/: 9,474 eclipses (0-4000 CE), dense windows, osculating elements,
+  meta constants, index entry point
+- validated against 6 known NASA eclipses (all match date + type)
+- info.md: file-format reference for the React frontend
+- Makefile, README; ephemeris + generated data gitignored
